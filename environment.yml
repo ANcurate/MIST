@@ -1,0 +1,24 @@
+name: mist
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - torch==2.9.0
+      - numpy==1.26.4
+      - scipy==1.14.1
+      - scikit-learn==1.5.2
+      - einops==0.8.1
+      - mne==1.10.2
+      - moabb==1.2.0
+      - dpeeg==0.3.6
+      # dpeeg import dependencies
+      - torchinfo==1.8.0
+      - torchmetrics==1.9.0
+      - tensorboard==2.18.0
+      - pandas==2.3.3
+      - matplotlib==3.10.0
+      - seaborn==0.12.2
+      # Notebook interface
+      - jupyterlab==4.4.10
