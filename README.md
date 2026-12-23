@@ -2,7 +2,7 @@
 
 Multiscale Increment and Spectral-prior Transformer for motor-imagery EEG decoding.
 
-![MIST architecture](MIST_Arch.png)
+
 
 ## Setup
 
